@@ -1,0 +1,51 @@
+{
+  "title": "bbgt-qec: [[120, 8, 3]] Chiral Double-Cover (2 x A_5 = I*) QEC Engine, TTB3-Bridge (5ns RTL), q=0.5 Instanton Predictor & PennyLane Backend",
+  "upload_type": "software",
+  "description": "Unified S^3/I* [[120, 8, 3]] Left/Right A_5-Cayley CSS stabilizer code engine integrating BBGT v2.0 invariants, TTB3-Bridge 5 ns RTL syndrome serialization (3 x uint64), q=0.5 deterministic Gross-Pitaevskii instanton bounce prediction (chi_0 = 15/8, sigma_tau^2 = 0), Gross-Pitaevskii phase-stiffness guarded 3D-CNN pre-decoding (rho_crit = 119/150), GF(2) BP-OSD algebraic decoding, a 232-qubit PennyLane circuit driver, and a pure Lean 4.36.0 formal certificate.",
+  "creators": [
+    {
+      "name": "Asare-Darko, Matthias",
+      "affiliation": "Darkon Research Laboratory (DRL-233)",
+      "orcid": "0000-0003-1542-2209"
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "Quantum Error Correction",
+    "PennyLane",
+    "Binary Icosahedral Group",
+    "TTB3-Bridge",
+    "Vacuum Instanton",
+    "Gross-Pitaevskii Equation",
+    "Lean 4",
+    "BP-OSD"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.21982043",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.21902103",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.21762442",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24424070",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.21711480",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}
